@@ -1,0 +1,11 @@
+**/logs
+
+**/*.jar
+
+mongo/data
+
+nginx/html/**
+
+redis/data
+
+portainer/data

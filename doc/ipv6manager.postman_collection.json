@@ -1,0 +1,353 @@
+{
+	"info": {
+		"_postman_id": "60c88edc-5124-4850-9875-4fc600d739fe",
+		"name": "ipv6manager",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "用户模块",
+			"item": [
+				{
+					"name": "用户登录",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{ipv6managerHost}}:{{ipv6managerPort}}/api/auth/login",
+							"host": [
+								"{{ipv6managerHost}}"
+							],
+							"port": "{{ipv6managerPort}}",
+							"path": [
+								"api",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "用户注册",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"yuluo\",\r\n    \"password\":\"w082916x\",\r\n    \"region\":\"庆阳市\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{ipv6managerHost}}:{{ipv6managerPort}}/api/auth/register",
+							"host": [
+								"{{ipv6managerHost}}"
+							],
+							"port": "{{ipv6managerPort}}",
+							"path": [
+								"api",
+								"auth",
+								"register"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "用户信息修改",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{ipv6managerHost}}:{{ipv6managerPort}}/api/user",
+							"host": [
+								"{{ipv6managerHost}}"
+							],
+							"port": "{{ipv6managerPort}}",
+							"path": [
+								"api",
+								"user"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "超级管理员创建普通用户",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{ipv6managerHost}}:{{ipv6managerPort}}/api/user/create_user",
+							"host": [
+								"{{ipv6managerHost}}"
+							],
+							"port": "{{ipv6managerPort}}",
+							"path": [
+								"api",
+								"user",
+								"create_user"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "获取登录验证码",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{ipv6managerHost}}:{{ipv6managerPort}}/api/code/",
+							"host": [
+								"{{ipv6managerHost}}"
+							],
+							"port": "{{ipv6managerPort}}",
+							"path": [
+								"api",
+								"code",
+								""
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "ipv6信息收集模块",
+			"item": [
+				{
+					"name": "服务测试",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{collectionIpv6Host}}:{{collectionIpv6Port}}/api/v1/checkStatus",
+							"host": [
+								"{{collectionIpv6Host}}"
+							],
+							"port": "{{collectionIpv6Port}}",
+							"path": [
+								"api",
+								"v1",
+								"checkStatus"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "主动收集ipv6信息",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{collectionIpv6Host}}:{{collectionIpv6Port}}/api/v1/ipv6",
+							"host": [
+								"{{collectionIpv6Host}}"
+							],
+							"port": "{{collectionIpv6Port}}",
+							"path": [
+								"api",
+								"v1",
+								"ipv6"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "ipv6模块",
+			"item": [
+				{
+					"name": "检查是否支持ipv6",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{ipv6managerHost}}:{{ipv6managerPort}}/api//checK_ipv6",
+							"host": [
+								"{{ipv6managerHost}}"
+							],
+							"port": "{{ipv6managerPort}}",
+							"path": [
+								"api",
+								"",
+								"checK_ipv6"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "获取所有的ipv6信息",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{ipv6managerHost}}:{{ipv6managerPort}}/api//ipv6info",
+							"host": [
+								"{{ipv6managerHost}}"
+							],
+							"port": "{{ipv6managerPort}}",
+							"path": [
+								"api",
+								"",
+								"ipv6info"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "分配ipv6到指定机器",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{ipv6managerHost}}:{{ipv6managerPort}}/api//set_ipv6",
+							"host": [
+								"{{ipv6managerHost}}"
+							],
+							"port": "{{ipv6managerPort}}",
+							"path": [
+								"api",
+								"",
+								"set_ipv6"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "随机分配一个ipv6地址",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{ipv6managerHost}}:{{ipv6managerPort}}/api/random_ipv6",
+							"host": [
+								"{{ipv6managerHost}}"
+							],
+							"port": "{{ipv6managerPort}}",
+							"path": [
+								"api",
+								"random_ipv6"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "日志模块",
+			"item": [
+				{
+					"name": "删除数据库中的日志",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{ipv6managerHost}}:{{ipv6managerPort}}/api/log/",
+							"host": [
+								"{{ipv6managerHost}}"
+							],
+							"port": "{{ipv6managerPort}}",
+							"path": [
+								"api",
+								"log",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "查看用户操作日志",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ5dWx1byIsImlhdCI6MTY3MzQyMDUxNiwiZXhwIjoxNjczNDIxOTU2fQ.3zncSyQEL_aAk0DopkjBF1pw5Uj1IzG6e_R54wUU2SM",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{ipv6managerHost}}:{{ipv6managerPort}}/api/log/",
+							"host": [
+								"{{ipv6managerHost}}"
+							],
+							"port": "{{ipv6managerPort}}",
+							"path": [
+								"api",
+								"log",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "查看ipv6信息收集日志",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{ipv6managerHost}}:{{ipv6managerPort}}/api/ipv6collectionlog",
+							"host": [
+								"{{ipv6managerHost}}"
+							],
+							"port": "{{ipv6managerPort}}",
+							"path": [
+								"api",
+								"ipv6collectionlog"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "演示控制器",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{ipv6managerHost}}:{{ipv6managerPort}}/api/demo-controller",
+					"host": [
+						"{{ipv6managerHost}}"
+					],
+					"port": "{{ipv6managerPort}}",
+					"path": [
+						"api",
+						"demo-controller"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
